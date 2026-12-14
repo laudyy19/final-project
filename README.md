@@ -68,3 +68,9 @@ Deployment: `git pull && docker compose up -d --build`.
 
 ## Hasil
 Lihat `reports/pipeline_run_summary.md` dan `reports/final_report.md`.
+
+## Anggota
+- Laudita (3324600050)
+
+## Catatan
+Pipeline diuji dengan 51 tes otomatis dan dijalankan lewat Airflow (Docker Compose).
