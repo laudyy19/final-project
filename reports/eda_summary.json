@@ -1,0 +1,64 @@
+{
+  "created_at": "2026-12-14T09:24:28+00:00",
+  "orders_with_delivery_info": 96476,
+  "late_orders": 7827,
+  "late_rate": 0.08112898544715784,
+  "top_states": [
+    {
+      "state": "SP",
+      "orders": 40495,
+      "late_rate": 0.057683612169756475
+    },
+    {
+      "state": "RJ",
+      "orders": 12353,
+      "late_rate": 0.1297186483811678
+    },
+    {
+      "state": "MG",
+      "orders": 11355,
+      "late_rate": 0.054501819307888826
+    },
+    {
+      "state": "RS",
+      "orders": 5344,
+      "late_rate": 0.06880808739605414
+    },
+    {
+      "state": "PR",
+      "orders": 4923,
+      "late_rate": 0.04779607010090282
+    },
+    {
+      "state": "SC",
+      "orders": 3547,
+      "late_rate": 0.0961444607125427
+    },
+    {
+      "state": "BA",
+      "orders": 3256,
+      "late_rate": 0.1368449633450991
+    },
+    {
+      "state": "DF",
+      "orders": 2080,
+      "late_rate": 0.07430997876857749
+    },
+    {
+      "state": "ES",
+      "orders": 1995,
+      "late_rate": 0.12224719101123596
+    },
+    {
+      "state": "GO",
+      "orders": 1957,
+      "late_rate": 0.07861220904699165
+    }
+  ],
+  "figures": [
+    "01_late_share.png",
+    "02_late_by_state.png",
+    "03_monthly_trend.png",
+    "04_drivers.png"
+  ]
+}
